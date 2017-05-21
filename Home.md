@@ -15,4 +15,4 @@ Screenshots of the gui are available at [this Imgur gallery](http://imgur.com/a/
 
 ### Deployment
 
-To deploy the app on your own computer download the files and place the unzipped files in you xampp htdocs folder. In phpmyadmin create a database called forum. The apps connect script will create the needed tables. Test data can be inserted with testData.sql
+To deploy the app on your own computer download the files and place the unzipped files in you xampp htdocs folder. In phpmyadmin create a database called forum. The apps connect script will create the needed tables. Database server connection details can be edited in connect.php if needed. Test data can be inserted with testData.sql.
